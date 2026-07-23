@@ -15,8 +15,18 @@
 
   <x-header></x-header>
 
-  <h1>Contact page</h1>
-  
+  <main>
+    
+    <div class="container-fluid text-center p-3 mt-3">
+
+      <h2>Contact page</h2>
+
+      <img src="https://picsum.photos/600/400" alt="">
+
+    </div>
+
+  </main>
+
 </body>
 
 </html>

@@ -12,7 +12,11 @@
 </head>
 
 <body>
+
+  <x-header></x-header>
+
   <h1>About page</h1>
+  
 </body>
 
 </html>

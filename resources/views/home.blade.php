@@ -13,7 +13,8 @@
 
 <body>
 
-  <header>
+  <x-header></x-header>
+  <!-- <header>
 
     <div class="container">
 
@@ -35,7 +36,7 @@
 
     </div>
 
-  </header>
+  </header> -->
 
   <h2>{{ $saluto }}</h2>
 

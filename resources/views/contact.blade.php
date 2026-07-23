@@ -16,6 +16,7 @@
   <x-header></x-header>
 
   <main>
+    
     <div class="container-fluid text-center p-3 mt-3">
 
       <h2>Contact page</h2>

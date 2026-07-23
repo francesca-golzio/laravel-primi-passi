@@ -13,6 +13,7 @@
 
 <body>
 
+  <x-header></x-header>
   <!-- <header>
 
     <div class="container">
@@ -22,7 +23,7 @@
       <nav>
         <ul class="nav justify-content-center">
           <li class="nav-item">
-            <a class="nav-link active" href="{{ route('home') }}" aria-current="page">Home</a>
+            <a class="nav-link active" href="{{ route('home') }}">Home</a>
           </li>
           <li class="nav-item">
             <a class="nav-link" href="{{ route('about') }}">About</a>
@@ -37,13 +38,11 @@
 
   </header> -->
 
-  <x-header></x-header>
-
   <main>
     <div class="container-fluid text-center p-3 mt-3">
 
-      <h2>Hello world</h2>
-      
+      <h2>{{ $saluto }}</h2>
+
       <img src="https://picsum.photos/id/65/600/400" alt="Sunrise" title="Hello Sunshine!">
 
     </div>

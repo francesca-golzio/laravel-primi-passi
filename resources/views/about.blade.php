@@ -16,13 +16,15 @@
   <x-header></x-header>
 
   <main>
+
     <div class="container-fluid text-center p-3 mt-3">
-
+  
       <h2>About page</h2>
-
+  
       <img src="https://picsum.photos/600/400" alt="">
-
+  
     </div>
+
   </main>
 
 </body>
